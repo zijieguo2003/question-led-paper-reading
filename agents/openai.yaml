@@ -1,0 +1,4 @@
+interface:
+  display_name: "问题引导式论文阅读"
+  short_description: "通过递进问题带读论文，动态校准理解并形成可迁移的研究洞见"
+  default_prompt: "Use $question-led-paper-reading to guide me through this paper one question at a time."
